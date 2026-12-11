@@ -1,0 +1,4815 @@
+{
+  "metadata": {
+    "institution": "IIM Bodh Gaya",
+    "program": "E-MBA Batch II (2026-28)",
+    "term": "Term I",
+    "generatedAt": "2026-12-11T05:36:20.807169+00:00"
+  },
+  "subjects": [
+    {
+      "id": "ait",
+      "name": "Advanced Information Technology",
+      "instructor": "Dr. Charu Naithani",
+      "components": [
+        {
+          "key": "cp",
+          "label": "CP",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "quiz",
+          "label": "Quiz",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "submission",
+          "label": "Submission",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "end_term",
+          "label": "End-Term",
+          "maxMarks": 40.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "90.00 - 100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "87.00 - 89.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "85.00 - 86.99",
+          "count": 6
+        },
+        {
+          "grade": "B PLUS",
+          "range": "76.00 - 84.99",
+          "count": 16
+        },
+        {
+          "grade": "B ONLY",
+          "range": "69.00 - 75.99",
+          "count": 6
+        },
+        {
+          "grade": "B MINUS",
+          "range": "65.00 - 68.99",
+          "count": 3
+        },
+        {
+          "grade": "C ONLY",
+          "range": "35.00 - 64.99",
+          "count": 1
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00 - 34.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 79.64,
+        "median": 83.0,
+        "max": 92.5,
+        "min": 61.5
+      }
+    },
+    {
+      "id": "dt",
+      "name": "Design Thinking",
+      "instructor": "Dr. Chiranjit Das",
+      "components": [
+        {
+          "key": "end_term_exam",
+          "label": "End term Exam",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "quiz",
+          "label": "Quiz",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "group_project",
+          "label": "Group Project",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "individual_assignment",
+          "label": "Individual Assignment",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "class_participation",
+          "label": "Class Participation",
+          "maxMarks": 10.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "90.00-100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "87.00-89.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "82.00-86.99",
+          "count": 6
+        },
+        {
+          "grade": "B PLUS",
+          "range": "74.00-81.99",
+          "count": 16
+        },
+        {
+          "grade": "B ONLY",
+          "range": "70.00-73.99",
+          "count": 7
+        },
+        {
+          "grade": "B MINUS",
+          "range": "67.00-69.99",
+          "count": 2
+        },
+        {
+          "grade": "C ONLY",
+          "range": "54.00-66.99",
+          "count": 1
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-53.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 77.28,
+        "median": 78.0,
+        "max": 90.0,
+        "min": 54.0
+      }
+    },
+    {
+      "id": "ma",
+      "name": "Managerial Accounting",
+      "instructor": "Prof. Shalini Agnihotri",
+      "components": [
+        {
+          "key": "quiz",
+          "label": "Quiz",
+          "maxMarks": 10.0
+        },
+        {
+          "key": "project",
+          "label": "Project",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "class_participants",
+          "label": "Class participants",
+          "maxMarks": 5.0
+        },
+        {
+          "key": "mid_term",
+          "label": "Mid Term",
+          "maxMarks": 25.0
+        },
+        {
+          "key": "end_term",
+          "label": "End Term",
+          "maxMarks": 30.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "96.00-100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "95.00-95.99",
+          "count": 2
+        },
+        {
+          "grade": "A MINUS",
+          "range": "91.00-94.99",
+          "count": 7
+        },
+        {
+          "grade": "B PLUS",
+          "range": "87.00-90.99",
+          "count": 16
+        },
+        {
+          "grade": "B ONLY",
+          "range": "82.00-86.99",
+          "count": 6
+        },
+        {
+          "grade": "B MINUS",
+          "range": "72.00-81.99",
+          "count": 3
+        },
+        {
+          "grade": "C ONLY",
+          "range": "63.00-71.99",
+          "count": 1
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-62.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 87.81,
+        "median": 89.25,
+        "max": 96.0,
+        "min": 63.5
+      }
+    },
+    {
+      "id": "mm1",
+      "name": "Marketing Management 1",
+      "instructor": "Dr. Amresh Kumar",
+      "components": [
+        {
+          "key": "mid_term",
+          "label": "Mid Term",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "quiz",
+          "label": "Quiz",
+          "maxMarks": 10.0
+        },
+        {
+          "key": "cp",
+          "label": "CP",
+          "maxMarks": 10.0
+        },
+        {
+          "key": "project",
+          "label": "Project",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "presentation",
+          "label": "Presentation",
+          "maxMarks": 10.0
+        },
+        {
+          "key": "end_term",
+          "label": "End Term",
+          "maxMarks": 30.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "84.00-100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "82.00-83.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "78.00-81.99",
+          "count": 6
+        },
+        {
+          "grade": "B PLUS",
+          "range": "72.00-77.99",
+          "count": 16
+        },
+        {
+          "grade": "B ONLY",
+          "range": "69.00-71.99",
+          "count": 6
+        },
+        {
+          "grade": "B MINUS",
+          "range": "57.00-68.99",
+          "count": 3
+        },
+        {
+          "grade": "C ONLY",
+          "range": "55.00-56.99",
+          "count": 1
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-54.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 73.74,
+        "median": 75.0,
+        "max": 84.5,
+        "min": 55.5
+      }
+    },
+    {
+      "id": "micro",
+      "name": "Microeconomics",
+      "instructor": "Dr. Madhumita Das",
+      "components": [
+        {
+          "key": "mid_term",
+          "label": "Mid Term",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "end_term",
+          "label": "End Term",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "quiz",
+          "label": "Quiz",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "project",
+          "label": "Project",
+          "maxMarks": 15.0
+        },
+        {
+          "key": "cp",
+          "label": "CP",
+          "maxMarks": 15.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "89.00-100.00",
+          "count": 2
+        },
+        {
+          "grade": "A ONLY",
+          "range": "86.00-88.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "84.00-85.99",
+          "count": 5
+        },
+        {
+          "grade": "B PLUS",
+          "range": "75.00-83.99",
+          "count": 15
+        },
+        {
+          "grade": "B ONLY",
+          "range": "65.00-74.99",
+          "count": 6
+        },
+        {
+          "grade": "B MINUS",
+          "range": "59.00-64.99",
+          "count": 3
+        },
+        {
+          "grade": "C ONLY",
+          "range": "45.00-58.99",
+          "count": 2
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-44.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 77.15,
+        "median": 79.96,
+        "max": 89.58,
+        "min": 45.17
+      }
+    },
+    {
+      "id": "ob",
+      "name": "Organisational Behaviour",
+      "instructor": "Prof. Manoj Jaiswal",
+      "components": [
+        {
+          "key": "mid_term",
+          "label": "Mid Term",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "quiz",
+          "label": "QUIZ",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "class_participation",
+          "label": "Class Participation",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "end_term",
+          "label": "End Term",
+          "maxMarks": 30.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "90.00-100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "83.00-89.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "79.00-82.99",
+          "count": 7
+        },
+        {
+          "grade": "B PLUS",
+          "range": "73.00-78.99",
+          "count": 14
+        },
+        {
+          "grade": "B ONLY",
+          "range": "69.00-72.99",
+          "count": 5
+        },
+        {
+          "grade": "B MINUS",
+          "range": "66.00-68.99",
+          "count": 4
+        },
+        {
+          "grade": "C ONLY",
+          "range": "60.00-65.99",
+          "count": 2
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-59.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 75.38,
+        "median": 76.0,
+        "max": 90.0,
+        "min": 60.0
+      }
+    },
+    {
+      "id": "stats",
+      "name": "Statistics for Management",
+      "instructor": "C V Sunil Kumar",
+      "components": [
+        {
+          "key": "midd_marks",
+          "label": "Midd Marks",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "end_marks",
+          "label": "End Marks",
+          "maxMarks": 30.0
+        },
+        {
+          "key": "group_assignment",
+          "label": "Group Assignment",
+          "maxMarks": 20.0
+        },
+        {
+          "key": "cp",
+          "label": "CP",
+          "maxMarks": 20.0
+        }
+      ],
+      "distribution": [
+        {
+          "grade": "A PLUS",
+          "range": "97.00-100.00",
+          "count": 1
+        },
+        {
+          "grade": "A ONLY",
+          "range": "92.50-96.99",
+          "count": 3
+        },
+        {
+          "grade": "A MINUS",
+          "range": "91.00-92.49",
+          "count": 6
+        },
+        {
+          "grade": "B PLUS",
+          "range": "86.00-90.99",
+          "count": 14
+        },
+        {
+          "grade": "B ONLY",
+          "range": "75.00-85.99",
+          "count": 7
+        },
+        {
+          "grade": "B MINUS",
+          "range": "66.00-74.99",
+          "count": 4
+        },
+        {
+          "grade": "C ONLY",
+          "range": "40.00-65.99",
+          "count": 1
+        },
+        {
+          "grade": "D ONLY",
+          "range": "30.00-39.99",
+          "count": 0
+        },
+        {
+          "grade": "FAIL",
+          "range": "Below 30",
+          "count": 0
+        },
+        {
+          "grade": "WITHDRAWN",
+          "range": "",
+          "count": 0
+        }
+      ],
+      "stats": {
+        "count": 36,
+        "mean": 84.67,
+        "median": 88.0,
+        "max": 97.0,
+        "min": 40.0
+      }
+    }
+  ],
+  "students": [
+    {
+      "regNo": "EMBA/0101/02",
+      "name": "ABHISHEK ADDY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 16.0,
+            "submission": 16.0,
+            "end_term": 21.0
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 19.0,
+            "group_project": 16.0,
+            "individual_assignment": 11.0,
+            "class_participation": 6.0
+          },
+          "total": 73.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 16.0,
+            "end_term": 24.0
+          },
+          "total": 83.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.5,
+            "quiz": 8.0,
+            "cp": 7.0,
+            "project": 16.0,
+            "presentation": 7.0,
+            "end_term": 21.0
+          },
+          "total": 74.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 12.0,
+            "end_term": 18.75,
+            "quiz": 20.0,
+            "project": 13.0,
+            "cp": 12.0
+          },
+          "total": 75.75,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 22.0,
+            "quiz": 14.0,
+            "class_participation": 9.0,
+            "end_term": 15.5
+          },
+          "total": 60.5,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 21.5,
+            "end_marks": 29.0,
+            "group_assignment": 14.0,
+            "cp": 18.0
+          },
+          "total": 82.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0102/02",
+      "name": "ABHISHEK PADHI",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 19.0,
+            "quiz": 17.0,
+            "submission": 17.5,
+            "end_term": 30.0
+          },
+          "total": 83.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 14.0,
+            "class_participation": 6.0
+          },
+          "total": 79.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 19.0,
+            "end_term": 27.0
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 16.0,
+            "presentation": 9.0,
+            "end_term": 25.0
+          },
+          "total": 81.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.67,
+            "end_term": 27.0,
+            "quiz": 20.0,
+            "project": 10.0,
+            "cp": 12.0
+          },
+          "total": 85.67,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 23.5,
+            "quiz": 19.0,
+            "class_participation": 18.0,
+            "end_term": 19.0
+          },
+          "total": 79.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 28.5,
+            "end_marks": 28.0,
+            "group_assignment": 14.0,
+            "cp": 19.0
+          },
+          "total": 89.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0103/02",
+      "name": "ADITYA PREMKUMAR TAPADIA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.5,
+            "quiz": 20.0,
+            "submission": 19.0,
+            "end_term": 31.0
+          },
+          "total": 85.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 22.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 18.0,
+            "class_participation": 6.0
+          },
+          "total": 82.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 23.5,
+            "end_term": 29.5
+          },
+          "total": 96.0,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 16.0,
+            "presentation": 6.0,
+            "end_term": 22.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.0,
+            "end_term": 26.25,
+            "quiz": 20.0,
+            "project": 9.0,
+            "cp": 11.0
+          },
+          "total": 82.25,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.0,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 19.5
+          },
+          "total": 75.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 26.5,
+            "end_marks": 29.0,
+            "group_assignment": 14.0,
+            "cp": 18.0
+          },
+          "total": 87.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0105/02",
+      "name": "AMIT KUMAR DEVRA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 18.5,
+            "quiz": 17.0,
+            "submission": 17.0,
+            "end_term": 26.0
+          },
+          "total": 78.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 14.0,
+            "class_participation": 8.0
+          },
+          "total": 82.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 21.5,
+            "end_term": 29.0
+          },
+          "total": 93.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.5,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 16.0,
+            "presentation": 8.0,
+            "end_term": 18.0
+          },
+          "total": 77.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.33,
+            "end_term": 26.25,
+            "quiz": 20.0,
+            "project": 9.0,
+            "cp": 11.0
+          },
+          "total": 81.58,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.0,
+            "quiz": 19.0,
+            "class_participation": 17.0,
+            "end_term": 19.5
+          },
+          "total": 82.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 30.0,
+            "end_marks": 28.0,
+            "group_assignment": 14.0,
+            "cp": 20.0
+          },
+          "total": 92.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0106/02",
+      "name": "AMIT KUMAR UPADHYAY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 17.5,
+            "quiz": 20.0,
+            "submission": 18.0,
+            "end_term": 31.0
+          },
+          "total": 86.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 25.0,
+            "quiz": 20.0,
+            "group_project": 14.0,
+            "individual_assignment": 18.0,
+            "class_participation": 8.0
+          },
+          "total": 85.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 7.33,
+            "project": 26.0,
+            "class_participants": 3.67,
+            "mid_term": 21.5,
+            "end_term": 29.0
+          },
+          "total": 87.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.5,
+            "quiz": 7.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 7.0,
+            "end_term": 25.0
+          },
+          "total": 80.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.67,
+            "end_term": 28.5,
+            "quiz": 17.6,
+            "project": 11.0,
+            "cp": 12.0
+          },
+          "total": 85.77,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.0,
+            "quiz": 19.0,
+            "class_participation": 16.0,
+            "end_term": 19.5
+          },
+          "total": 81.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 30.0,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 92.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0107/02",
+      "name": "ANIKET DAS",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.0,
+            "quiz": 20.0,
+            "submission": 17.5,
+            "end_term": 32.0
+          },
+          "total": 84.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 20.0,
+            "group_project": 14.0,
+            "individual_assignment": 10.0,
+            "class_participation": 8.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 26.0,
+            "class_participants": 5.0,
+            "mid_term": 22.0,
+            "end_term": 27.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.0,
+            "quiz": 9.0,
+            "cp": 6.0,
+            "project": 15.0,
+            "presentation": 4.0,
+            "end_term": 23.0
+          },
+          "total": 75.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 22.5,
+            "quiz": 18.4,
+            "project": 10.0,
+            "cp": 12.0
+          },
+          "total": 77.57,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.5,
+            "quiz": 19.0,
+            "class_participation": 18.0,
+            "end_term": 19.0
+          },
+          "total": 83.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 28.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 91.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0109/02",
+      "name": "ANJAN SAHA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 20.0,
+            "submission": 20.0,
+            "end_term": 28.0
+          },
+          "total": 84.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 20.0,
+            "group_project": 14.0,
+            "individual_assignment": 13.0,
+            "class_participation": 8.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 26.0,
+            "class_participants": 5.0,
+            "mid_term": 16.5,
+            "end_term": 30.0
+          },
+          "total": 87.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.5,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 6.5,
+            "end_term": 24.0
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.0,
+            "end_term": 25.5,
+            "quiz": 20.0,
+            "project": 11.0,
+            "cp": 12.0
+          },
+          "total": 82.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 20.0,
+            "class_participation": 20.0,
+            "end_term": 19.0
+          },
+          "total": 85.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 25.0,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 86.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0111/02",
+      "name": "ANKIT BHATTACHARJEE",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 16.0,
+            "submission": 16.5,
+            "end_term": 17.0
+          },
+          "total": 66.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 22.0,
+            "quiz": 20.0,
+            "group_project": 14.0,
+            "individual_assignment": 12.0,
+            "class_participation": 7.0
+          },
+          "total": 75.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 26.0,
+            "class_participants": 5.0,
+            "mid_term": 18.0,
+            "end_term": 28.0
+          },
+          "total": 87.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.0,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 15.0,
+            "presentation": 7.0,
+            "end_term": 17.0
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 12.67,
+            "end_term": 18.75,
+            "quiz": 20.0,
+            "project": 11.0,
+            "cp": 11.0
+          },
+          "total": 73.42,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 24.5,
+            "quiz": 18.0,
+            "class_participation": 17.0,
+            "end_term": 17.0
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 25.0,
+            "end_marks": 16.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 75.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0112/02",
+      "name": "ANKIT KUMAR",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.0,
+            "quiz": 19.0,
+            "submission": 18.5,
+            "end_term": 34.0
+          },
+          "total": 86.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 20.0,
+            "group_project": 14.0,
+            "individual_assignment": 10.0,
+            "class_participation": 6.0
+          },
+          "total": 73.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 8.67,
+            "project": 26.0,
+            "class_participants": 4.33,
+            "mid_term": 20.5,
+            "end_term": 27.0
+          },
+          "total": 86.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 12.0,
+            "quiz": 10.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 6.0,
+            "end_term": 23.0
+          },
+          "total": 74.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.0,
+            "end_term": 21.75,
+            "quiz": 17.6,
+            "project": 13.0,
+            "cp": 12.0
+          },
+          "total": 78.35,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 25.0,
+            "quiz": 17.0,
+            "class_participation": 18.0,
+            "end_term": 18.0
+          },
+          "total": 78.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 28.0,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0113/02",
+      "name": "ANKIT SINGH",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.0,
+            "quiz": 20.0,
+            "submission": 14.0,
+            "end_term": 29.0
+          },
+          "total": 78.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 17.0,
+            "group_project": 15.0,
+            "individual_assignment": 12.0,
+            "class_participation": 6.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 20.0,
+            "end_term": 27.5
+          },
+          "total": 90.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.5,
+            "quiz": 0.0,
+            "cp": 5.0,
+            "project": 13.0,
+            "presentation": 2.0,
+            "end_term": 21.0
+          },
+          "total": 57.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 19.5,
+            "quiz": 0.0,
+            "project": 0.0,
+            "cp": 11.0
+          },
+          "total": 45.17,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.0,
+            "quiz": 19.0,
+            "class_participation": 17.0,
+            "end_term": 18.0
+          },
+          "total": 80.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 9.0,
+            "end_marks": 0.0,
+            "group_assignment": 16.0,
+            "cp": 15.0
+          },
+          "total": 40.0,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0114/02",
+      "name": "ANUPREETA DAS",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 14.0,
+            "quiz": 19.0,
+            "submission": 16.0,
+            "end_term": 35.0
+          },
+          "total": 84.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 25.0,
+            "quiz": 20.0,
+            "group_project": 15.0,
+            "individual_assignment": 19.0,
+            "class_participation": 8.0
+          },
+          "total": 87.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 19.0,
+            "end_term": 29.0
+          },
+          "total": 91.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.5,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 13.0,
+            "presentation": 7.0,
+            "end_term": 24.5
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 17.33,
+            "end_term": 26.25,
+            "quiz": 20.0,
+            "project": 13.0,
+            "cp": 13.0
+          },
+          "total": 89.58,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.0,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 20.5
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 28.0,
+            "end_marks": 26.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0115/02",
+      "name": "ASHWANI BHARDWAJ",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 17.0,
+            "quiz": 19.0,
+            "submission": 16.5,
+            "end_term": 23.0
+          },
+          "total": 75.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 18.0,
+            "group_project": 15.0,
+            "individual_assignment": 18.0,
+            "class_participation": 7.0
+          },
+          "total": 79.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 9.33,
+            "project": 28.0,
+            "class_participants": 4.67,
+            "mid_term": 20.0,
+            "end_term": 27.0
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 13.0,
+            "presentation": 6.0,
+            "end_term": 18.0
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 22.5,
+            "quiz": 20.0,
+            "project": 12.0,
+            "cp": 13.0
+          },
+          "total": 82.17,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 22.0,
+            "quiz": 14.0,
+            "class_participation": 7.0,
+            "end_term": 17.0
+          },
+          "total": 60.0,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 27.5,
+            "end_marks": 25.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 87.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0116/02",
+      "name": "ASHWINI KUMAR SRIVASTAVA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 19.5,
+            "quiz": 20.0,
+            "submission": 19.0,
+            "end_term": 34.0
+          },
+          "total": 92.5,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 19.0,
+            "group_project": 15.0,
+            "individual_assignment": 16.0,
+            "class_participation": 7.0
+          },
+          "total": 80.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 19.0,
+            "end_term": 28.5
+          },
+          "total": 90.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.0,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 13.0,
+            "presentation": 5.0,
+            "end_term": 20.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 12.67,
+            "end_term": 24.0,
+            "quiz": 20.0,
+            "project": 10.0,
+            "cp": 12.0
+          },
+          "total": 78.67,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 19.0
+          },
+          "total": 75.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 25.5,
+            "end_marks": 29.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 89.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0117/02",
+      "name": "AYAN SINHA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 13.0,
+            "quiz": 8.0,
+            "submission": 16.5,
+            "end_term": 33.0
+          },
+          "total": 70.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 19.0,
+            "quiz": 19.0,
+            "group_project": 15.0,
+            "individual_assignment": 10.0,
+            "class_participation": 7.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 9.33,
+            "project": 28.0,
+            "class_participants": 4.67,
+            "mid_term": 20.0,
+            "end_term": 28.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.5,
+            "quiz": 9.0,
+            "cp": 3.0,
+            "project": 13.0,
+            "presentation": 0.0,
+            "end_term": 16.0
+          },
+          "total": 55.5,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.67,
+            "end_term": 26.25,
+            "quiz": 20.0,
+            "project": 11.0,
+            "cp": 13.0
+          },
+          "total": 86.92,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 19.0,
+            "class_participation": 10.0,
+            "end_term": 20.5
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 13.5,
+            "end_marks": 20.0,
+            "group_assignment": 16.0,
+            "cp": 17.0
+          },
+          "total": 66.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0118/02",
+      "name": "DEV PRAKASH DUBEY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 20.0,
+            "submission": 18.5,
+            "end_term": 28.0
+          },
+          "total": 82.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 19.0,
+            "group_project": 15.0,
+            "individual_assignment": 16.0,
+            "class_participation": 6.0
+          },
+          "total": 80.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 19.0,
+            "end_term": 27.5
+          },
+          "total": 89.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 19.0,
+            "quiz": 7.0,
+            "cp": 8.0,
+            "project": 12.0,
+            "presentation": 4.0,
+            "end_term": 19.0
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 18.0,
+            "end_term": 23.25,
+            "quiz": 20.0,
+            "project": 8.0,
+            "cp": 12.0
+          },
+          "total": 81.25,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.5,
+            "quiz": 20.0,
+            "class_participation": 8.0,
+            "end_term": 17.0
+          },
+          "total": 72.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 20.0
+          },
+          "total": 93.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0119/02",
+      "name": "GANAPATI SAINI",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 16.0,
+            "submission": 17.0,
+            "end_term": 20.0
+          },
+          "total": 69.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 17.0,
+            "group_project": 15.0,
+            "individual_assignment": 12.0,
+            "class_participation": 6.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 24.0,
+            "class_participants": 2.0,
+            "mid_term": 14.5,
+            "end_term": 13.0
+          },
+          "total": 63.5,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 13.0,
+            "quiz": 7.0,
+            "cp": 8.0,
+            "project": 12.0,
+            "presentation": 6.0,
+            "end_term": 14.5
+          },
+          "total": 60.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.0,
+            "end_term": 21.0,
+            "quiz": 17.6,
+            "project": 10.0,
+            "cp": 11.0
+          },
+          "total": 73.6,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 25.5,
+            "quiz": 14.0,
+            "class_participation": 8.0,
+            "end_term": 19.0
+          },
+          "total": 66.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 11.0,
+            "end_marks": 23.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 68.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0120/02",
+      "name": "GAURANG SAHU",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 19.0,
+            "submission": 18.5,
+            "end_term": 31.0
+          },
+          "total": 84.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 19.0,
+            "group_project": 15.0,
+            "individual_assignment": 10.0,
+            "class_participation": 7.0
+          },
+          "total": 74.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 8.67,
+            "project": 24.0,
+            "class_participants": 4.33,
+            "mid_term": 19.0,
+            "end_term": 28.0
+          },
+          "total": 84.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.5,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 12.0,
+            "presentation": 6.5,
+            "end_term": 21.0
+          },
+          "total": 72.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 27.0,
+            "quiz": 0.0,
+            "project": 13.0,
+            "cp": 11.0
+          },
+          "total": 65.67,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 23.5,
+            "quiz": 19.0,
+            "class_participation": 10.0,
+            "end_term": 17.0
+          },
+          "total": 69.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 28.5,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 20.0
+          },
+          "total": 92.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0121/02",
+      "name": "GAURAV ARYAN",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 10.5,
+            "quiz": 19.0,
+            "submission": 14.0,
+            "end_term": 18.0
+          },
+          "total": 61.5,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 0.0,
+            "group_project": 15.0,
+            "individual_assignment": 10.0,
+            "class_participation": 8.0
+          },
+          "total": 54.0,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 24.0,
+            "class_participants": 5.0,
+            "mid_term": 11.0,
+            "end_term": 28.5
+          },
+          "total": 78.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 3.0,
+            "project": 12.0,
+            "presentation": 0.0,
+            "end_term": 18.0
+          },
+          "total": 57.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.0,
+            "end_term": 26.25,
+            "quiz": 0.0,
+            "project": 0.0,
+            "cp": 9.0
+          },
+          "total": 49.25,
+          "grade": "C ONLY",
+          "finalGrade": "C ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 25.5,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 19.0
+          },
+          "total": 74.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 14.5,
+            "end_marks": 23.0,
+            "group_assignment": 16.0,
+            "cp": 16.0
+          },
+          "total": 69.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0122/02",
+      "name": "JANMEJAY KUMAR SINGH",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 18.5,
+            "quiz": 18.0,
+            "submission": 15.0,
+            "end_term": 28.0
+          },
+          "total": 79.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 20.0,
+            "group_project": 15.0,
+            "individual_assignment": 0.0,
+            "class_participation": 9.0
+          },
+          "total": 67.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 24.0,
+            "class_participants": 5.0,
+            "mid_term": 23.0,
+            "end_term": 28.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 10.0,
+            "project": 12.0,
+            "presentation": 9.0,
+            "end_term": 19.0
+          },
+          "total": 74.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 18.0,
+            "end_term": 25.5,
+            "quiz": 19.2,
+            "project": 0.0,
+            "cp": 11.0
+          },
+          "total": 73.7,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 28.0,
+            "quiz": 20.0,
+            "class_participation": 20.0,
+            "end_term": 22.0
+          },
+          "total": 90.0,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 25.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 87.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0123/02",
+      "name": "JYOTISMAN THAKUR",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 17.5,
+            "quiz": 18.0,
+            "submission": 16.0,
+            "end_term": 20.0
+          },
+          "total": 71.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 18.0,
+            "group_project": 18.0,
+            "individual_assignment": 12.0,
+            "class_participation": 8.0
+          },
+          "total": 79.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 8.67,
+            "project": 24.0,
+            "class_participants": 4.33,
+            "mid_term": 19.0,
+            "end_term": 28.0
+          },
+          "total": 84.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 13.0,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 14.0,
+            "presentation": 9.0,
+            "end_term": 18.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.0,
+            "end_term": 27.0,
+            "quiz": 18.4,
+            "project": 12.0,
+            "cp": 13.0
+          },
+          "total": 84.4,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 23.0,
+            "quiz": 19.0,
+            "class_participation": 9.0,
+            "end_term": 18.0
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 13.0,
+            "end_marks": 28.0,
+            "group_assignment": 14.0,
+            "cp": 19.0
+          },
+          "total": 74.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0124/02",
+      "name": "KISHAN LOHANI",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 20.0,
+            "submission": 18.5,
+            "end_term": 33.0
+          },
+          "total": 88.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 20.0,
+            "group_project": 18.0,
+            "individual_assignment": 18.0,
+            "class_participation": 8.0
+          },
+          "total": 87.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 22.0,
+            "end_term": 29.0
+          },
+          "total": 94.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 8.0,
+            "cp": 8.0,
+            "project": 14.0,
+            "presentation": 6.0,
+            "end_term": 21.0
+          },
+          "total": 72.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.67,
+            "end_term": 25.0,
+            "quiz": 20.0,
+            "project": 12.0,
+            "cp": 10.0
+          },
+          "total": 82.67,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.5,
+            "quiz": 20.0,
+            "class_participation": 15.0,
+            "end_term": 20.0
+          },
+          "total": 82.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 29.0,
+            "group_assignment": 14.0,
+            "cp": 18.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0125/02",
+      "name": "KRISHNA VIGHNESS CHINTAPALLI",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 17.0,
+            "quiz": 20.0,
+            "submission": 17.5,
+            "end_term": 29.0
+          },
+          "total": 83.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 20.0,
+            "group_project": 18.0,
+            "individual_assignment": 16.0,
+            "class_participation": 8.0
+          },
+          "total": 82.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 9.33,
+            "project": 28.0,
+            "class_participants": 4.67,
+            "mid_term": 20.5,
+            "end_term": 29.0
+          },
+          "total": 91.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.0,
+            "quiz": 8.0,
+            "cp": 9.0,
+            "project": 14.0,
+            "presentation": 6.0,
+            "end_term": 24.0
+          },
+          "total": 75.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 26.25,
+            "quiz": 0.0,
+            "project": 11.0,
+            "cp": 11.0
+          },
+          "total": 62.92,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 19.5
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 14.0,
+            "cp": 18.0
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0126/02",
+      "name": "KSHITIJ ANAND",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 17.0,
+            "quiz": 20.0,
+            "submission": 20.0,
+            "end_term": 32.0
+          },
+          "total": 89.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 25.0,
+            "quiz": 20.0,
+            "group_project": 18.0,
+            "individual_assignment": 15.0,
+            "class_participation": 9.0
+          },
+          "total": 87.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 25.0,
+            "end_term": 27.0
+          },
+          "total": 95.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.5,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 14.0,
+            "presentation": 8.0,
+            "end_term": 23.0
+          },
+          "total": 78.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 17.0,
+            "end_term": 27.75,
+            "quiz": 20.0,
+            "project": 10.0,
+            "cp": 11.0
+          },
+          "total": 85.75,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.5,
+            "quiz": 16.0,
+            "class_participation": 10.0,
+            "end_term": 15.5
+          },
+          "total": 69.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 14.0,
+            "cp": 19.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0127/02",
+      "name": "KUSHAGRA SINGH",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 19.0,
+            "submission": 16.5,
+            "end_term": 25.0
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 20.0,
+            "group_project": 18.0,
+            "individual_assignment": 14.0,
+            "class_participation": 7.0
+          },
+          "total": 80.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 28.0,
+            "class_participants": 5.0,
+            "mid_term": 19.0,
+            "end_term": 27.0
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.0,
+            "quiz": 9.0,
+            "cp": 10.0,
+            "project": 14.0,
+            "presentation": 9.0,
+            "end_term": 22.0
+          },
+          "total": 82.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.0,
+            "end_term": 23.25,
+            "quiz": 20.0,
+            "project": 12.0,
+            "cp": 11.0
+          },
+          "total": 82.25,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.0,
+            "quiz": 19.0,
+            "class_participation": 17.0,
+            "end_term": 17.5
+          },
+          "total": 80.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 25.0,
+            "group_assignment": 14.0,
+            "cp": 17.0
+          },
+          "total": 85.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0128/02",
+      "name": "MAHESWARAPU S. CHARY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.0,
+            "quiz": 13.0,
+            "submission": 17.5,
+            "end_term": 23.0
+          },
+          "total": 68.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 20.0,
+            "group_project": 13.0,
+            "individual_assignment": 13.0,
+            "class_participation": 6.0
+          },
+          "total": 72.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 27.0,
+            "class_participants": 5.0,
+            "mid_term": 1.0,
+            "end_term": 29.0
+          },
+          "total": 72.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 12.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 6.0,
+            "end_term": 20.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 24.75,
+            "quiz": 0.0,
+            "project": 10.0,
+            "cp": 10.0
+          },
+          "total": 59.42,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 19.5,
+            "quiz": 20.0,
+            "class_participation": 8.0,
+            "end_term": 18.5
+          },
+          "total": 66.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 24.0,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 85.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0130/02",
+      "name": "MONIKA KUMARI",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.5,
+            "quiz": 18.0,
+            "submission": 18.0,
+            "end_term": 29.0
+          },
+          "total": 80.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 25.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 17.0,
+            "class_participation": 7.0
+          },
+          "total": 85.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 29.0,
+            "class_participants": 5.0,
+            "mid_term": 22.0,
+            "end_term": 29.0
+          },
+          "total": 95.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.0,
+            "quiz": 10.0,
+            "cp": 8.0,
+            "project": 14.0,
+            "presentation": 6.0,
+            "end_term": 24.0
+          },
+          "total": 80.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 16.0,
+            "end_term": 27.0,
+            "quiz": 20.0,
+            "project": 11.0,
+            "cp": 13.0
+          },
+          "total": 87.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 28.0,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 18.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 30.0,
+            "end_marks": 28.0,
+            "group_assignment": 19.0,
+            "cp": 20.0
+          },
+          "total": 97.0,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0131/02",
+      "name": "MURALISHANKAR KRISHNAMOORTHY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 20.0,
+            "quiz": 19.0,
+            "submission": 16.5,
+            "end_term": 32.0
+          },
+          "total": 87.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 26.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 18.0,
+            "class_participation": 10.0
+          },
+          "total": 90.0,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 29.0,
+            "class_participants": 5.0,
+            "mid_term": 22.0,
+            "end_term": 28.5
+          },
+          "total": 94.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.5,
+            "quiz": 9.0,
+            "cp": 10.0,
+            "project": 14.0,
+            "presentation": 10.0,
+            "end_term": 25.0
+          },
+          "total": 84.5,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.33,
+            "end_term": 25.5,
+            "quiz": 20.0,
+            "project": 13.0,
+            "cp": 14.0
+          },
+          "total": 87.83,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 25.0,
+            "quiz": 20.0,
+            "class_participation": 20.0,
+            "end_term": 20.5
+          },
+          "total": 85.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 27.5,
+            "end_marks": 28.0,
+            "group_assignment": 19.0,
+            "cp": 19.0
+          },
+          "total": 93.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0132/02",
+      "name": "NAWESH KUMAR",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.0,
+            "quiz": 19.0,
+            "submission": 16.0,
+            "end_term": 27.0
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 22.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 15.0,
+            "class_participation": 7.0
+          },
+          "total": 80.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 29.0,
+            "class_participants": 5.0,
+            "mid_term": 22.0,
+            "end_term": 28.0
+          },
+          "total": 94.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.5,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 14.0,
+            "presentation": 6.0,
+            "end_term": 24.5
+          },
+          "total": 79.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.33,
+            "end_term": 23.25,
+            "quiz": 18.4,
+            "project": 10.0,
+            "cp": 10.0
+          },
+          "total": 76.98,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 27.5,
+            "quiz": 18.0,
+            "class_participation": 10.0,
+            "end_term": 19.0
+          },
+          "total": 74.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 19.0,
+            "cp": 20.0
+          },
+          "total": 96.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0133/02",
+      "name": "SHUDHANSHU SEKHER SINGH",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 13.0,
+            "submission": 17.0,
+            "end_term": 19.0
+          },
+          "total": 65.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 20.0,
+            "group_project": 13.0,
+            "individual_assignment": 10.0,
+            "class_participation": 7.0
+          },
+          "total": 74.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 8.0,
+            "project": 27.0,
+            "class_participants": 5.0,
+            "mid_term": 17.0,
+            "end_term": 25.5
+          },
+          "total": 82.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 17.0,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 15.0,
+            "presentation": 6.0,
+            "end_term": 18.0
+          },
+          "total": 72.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.33,
+            "end_term": 26.25,
+            "quiz": 19.2,
+            "project": 10.0,
+            "cp": 12.0
+          },
+          "total": 82.78,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.0,
+            "quiz": 19.0,
+            "class_participation": 15.0,
+            "end_term": 17.5
+          },
+          "total": 77.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 12.0,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 17.0
+          },
+          "total": 72.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0134/02",
+      "name": "SINO ANTONY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 19.0,
+            "quiz": 20.0,
+            "submission": 18.5,
+            "end_term": 27.0
+          },
+          "total": 84.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 20.0,
+            "group_project": 16.0,
+            "individual_assignment": 12.0,
+            "class_participation": 9.0
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 9.33,
+            "project": 29.0,
+            "class_participants": 4.67,
+            "mid_term": 19.0,
+            "end_term": 26.5
+          },
+          "total": 88.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 9.0,
+            "project": 14.0,
+            "presentation": 9.0,
+            "end_term": 20.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 12.67,
+            "end_term": 18.0,
+            "quiz": 20.0,
+            "project": 12.0,
+            "cp": 11.0
+          },
+          "total": 73.67,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 24.0,
+            "quiz": 20.0,
+            "class_participation": 18.0,
+            "end_term": 18.0
+          },
+          "total": 80.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 22.5,
+            "end_marks": 27.0,
+            "group_assignment": 19.0,
+            "cp": 19.0
+          },
+          "total": 87.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0135/02",
+      "name": "SOURAV YOGI PUSHKRAJ",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 20.0,
+            "submission": 16.5,
+            "end_term": 31.0
+          },
+          "total": 83.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 20.0,
+            "group_project": 17.0,
+            "individual_assignment": 13.0,
+            "class_participation": 6.0
+          },
+          "total": 80.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 21.0,
+            "end_term": 29.0
+          },
+          "total": 90.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.5,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 15.0,
+            "presentation": 8.0,
+            "end_term": 24.0
+          },
+          "total": 78.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 14.67,
+            "end_term": 24.75,
+            "quiz": 0.0,
+            "project": 10.0,
+            "cp": 10.0
+          },
+          "total": 59.42,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.0,
+            "quiz": 19.0,
+            "class_participation": 9.0,
+            "end_term": 19.0
+          },
+          "total": 73.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 23.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 86.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0136/02",
+      "name": "SUBHOJIT ROY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.5,
+            "quiz": 20.0,
+            "submission": 15.0,
+            "end_term": 25.0
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 21.0,
+            "quiz": 20.0,
+            "group_project": 17.0,
+            "individual_assignment": 12.0,
+            "class_participation": 7.0
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 20.5,
+            "end_term": 28.5
+          },
+          "total": 89.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 18.5,
+            "quiz": 9.0,
+            "cp": 10.0,
+            "project": 15.0,
+            "presentation": 5.0,
+            "end_term": 25.0
+          },
+          "total": 82.5,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 13.33,
+            "end_term": 23.25,
+            "quiz": 20.0,
+            "project": 10.0,
+            "cp": 10.0
+          },
+          "total": 76.58,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 25.0,
+            "quiz": 20.0,
+            "class_participation": 7.0,
+            "end_term": 16.5
+          },
+          "total": 68.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 26.5,
+            "end_marks": 27.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 88.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0137/02",
+      "name": "T SRICHARAN",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 18.0,
+            "quiz": 20.0,
+            "submission": 20.0,
+            "end_term": 27.0
+          },
+          "total": 85.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 20.0,
+            "quiz": 19.0,
+            "group_project": 13.0,
+            "individual_assignment": 10.0,
+            "class_participation": 6.0
+          },
+          "total": 68.0,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 24.0,
+            "end_term": 27.5
+          },
+          "total": 91.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 15.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 6.0,
+            "end_term": 23.0
+          },
+          "total": 76.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 18.0,
+            "end_term": 25.5,
+            "quiz": 20.0,
+            "project": 11.0,
+            "cp": 11.0
+          },
+          "total": 85.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 24.0,
+            "quiz": 20.0,
+            "class_participation": 7.0,
+            "end_term": 18.5
+          },
+          "total": 69.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 92.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0138/02",
+      "name": "VARUN KUMAR D",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 16.0,
+            "quiz": 20.0,
+            "submission": 17.0,
+            "end_term": 22.0
+          },
+          "total": 75.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 17.0,
+            "quiz": 19.0,
+            "group_project": 17.0,
+            "individual_assignment": 10.0,
+            "class_participation": 7.0
+          },
+          "total": 70.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 18.0,
+            "end_term": 27.0
+          },
+          "total": 85.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 14.0,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 15.0,
+            "presentation": 6.0,
+            "end_term": 22.0
+          },
+          "total": 73.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 12.67,
+            "end_term": 21.75,
+            "quiz": 20.0,
+            "project": 8.0,
+            "cp": 11.0
+          },
+          "total": 73.42,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 24.0,
+            "quiz": 18.0,
+            "class_participation": 8.0,
+            "end_term": 18.5
+          },
+          "total": 68.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 24.5,
+            "end_marks": 21.0,
+            "group_assignment": 16.0,
+            "cp": 18.0
+          },
+          "total": 79.5,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0139/02",
+      "name": "VEDANTH CHAKRABORTY",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 15.5,
+            "quiz": 20.0,
+            "submission": 18.5,
+            "end_term": 32.0
+          },
+          "total": 86.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 24.0,
+            "quiz": 20.0,
+            "group_project": 17.0,
+            "individual_assignment": 15.0,
+            "class_participation": 9.0
+          },
+          "total": 85.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 20.0,
+            "end_term": 18.5
+          },
+          "total": 78.5,
+          "grade": "B MINUS",
+          "finalGrade": "B MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 17.0,
+            "quiz": 9.0,
+            "cp": 8.0,
+            "project": 15.0,
+            "presentation": 9.0,
+            "end_term": 25.0
+          },
+          "total": 83.0,
+          "grade": "A ONLY",
+          "finalGrade": "A ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 15.33,
+            "end_term": 23.25,
+            "quiz": 20.0,
+            "project": 9.0,
+            "cp": 11.0
+          },
+          "total": 78.58,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 19.0,
+            "class_participation": 10.0,
+            "end_term": 21.5
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 30.0,
+            "end_marks": 20.0,
+            "group_assignment": 16.0,
+            "cp": 17.0
+          },
+          "total": 83.0,
+          "grade": "B ONLY",
+          "finalGrade": "B ONLY",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    },
+    {
+      "regNo": "EMBA/0140/02",
+      "name": "YASTIKA GUPTA",
+      "results": {
+        "ait": {
+          "scores": {
+            "cp": 13.5,
+            "quiz": 20.0,
+            "submission": 18.0,
+            "end_term": 35.0
+          },
+          "total": 86.5,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "dt": {
+          "scores": {
+            "end_term_exam": 23.0,
+            "quiz": 20.0,
+            "group_project": 17.0,
+            "individual_assignment": 10.0,
+            "class_participation": 7.0
+          },
+          "total": 77.0,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ma": {
+          "scores": {
+            "quiz": 10.0,
+            "project": 25.0,
+            "class_participants": 5.0,
+            "mid_term": 20.5,
+            "end_term": 30.0
+          },
+          "total": 90.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "mm1": {
+          "scores": {
+            "mid_term": 16.5,
+            "quiz": 9.0,
+            "cp": 7.0,
+            "project": 15.0,
+            "presentation": 8.0,
+            "end_term": 21.0
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "micro": {
+          "scores": {
+            "mid_term": 18.0,
+            "end_term": 26.25,
+            "quiz": 20.0,
+            "project": 12.0,
+            "cp": 13.0
+          },
+          "total": 89.25,
+          "grade": "A PLUS",
+          "finalGrade": "A PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "ob": {
+          "scores": {
+            "mid_term": 26.5,
+            "quiz": 20.0,
+            "class_participation": 10.0,
+            "end_term": 20.0
+          },
+          "total": 76.5,
+          "grade": "B PLUS",
+          "finalGrade": "B PLUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        },
+        "stats": {
+          "scores": {
+            "midd_marks": 29.0,
+            "end_marks": 28.0,
+            "group_assignment": 16.0,
+            "cp": 19.0
+          },
+          "total": 92.0,
+          "grade": "A MINUS",
+          "finalGrade": "A MINUS",
+          "attendance": "",
+          "reEvaluation": "",
+          "makeUp": "",
+          "remarks": ""
+        }
+      }
+    }
+  ]
+}
